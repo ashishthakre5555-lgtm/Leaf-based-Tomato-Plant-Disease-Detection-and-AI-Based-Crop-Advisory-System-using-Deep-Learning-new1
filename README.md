@@ -1,0 +1,2 @@
+# Leaf-based-Tomato-Plant-Disease-Detection-and-AI-Based-Crop-Advisory-System-using-Deep-Learning-new1
+The goal of this project is to build an AI-powered tomato plant disease detection system that classifies tomato plant leaf images into multiple disease categories using deep learning.  AI-generated crop advisory information such as disease description, causes, preventive measures, and treatment suggestions using a Generative AI module. 
